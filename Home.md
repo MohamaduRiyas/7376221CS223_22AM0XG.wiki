@@ -1,33 +1,33 @@
-Docker Commands Guide
-1. Account Creation
-Created the accounts.
-2. Docker Desktop
-Installed Docker Desktop.
-3. Python Version Check
-Checked the version of Python (Python 3).
-Docker General Commands
-docker version
-Displays the Docker version information.
+1.Created the accounts.
 
+2.Docker Desktop.
 
-docker info
-Provides detailed information about Docker's system-wide status.
+3.Checked the version of the python(python 3)
 
-docker --help
-Shows the help information and available commands for Docker.
+4.Commands for Docker
 
-Docker Registry Commands
-docker login
-Prompts for username and password to authenticate with the Docker registry.
-Example:
+# DOCKER GENERAL COMMANDS:
 
-makefile
-Copy code
-Username:
-Password:
+--- 1.docker version      
+![image](https://github.com/user-attachments/assets/54eec671-dfb1-4b28-bbd8-76d3b29dd205)
+
+--- 2.docker info
+
+--- 3.docker --help
+
+# DOCKER REGISTORY COMMANDS
+
+---4.docker login   
+user name:
+pass word:
 Login Succeeded
-docker logout
-Logs out from the Docker registry.
 
-docker search <img-name>
-Searches for images on Docker Hub matching the specified name.
+---5. docker log out
+
+---6.docker search (img-name)
+
+---7.docker images
+
+---8.docker pull nginx(name of the img) 
+
+---9.docker push,save,load,rmi (img_name),docker ps(container),docker ps -a,docker rm (container_ID)
