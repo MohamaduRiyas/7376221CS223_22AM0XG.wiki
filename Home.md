@@ -76,3 +76,8 @@ stop --
 ----12.docker logs
 
 --13.docker run -itd
+
+
+images
+![image](https://github.com/user-attachments/assets/bc4ea671-77ca-4c16-8bec-70570fc7d078)
+![image](https://github.com/user-attachments/assets/b09e33ed-edf8-4658-85ff-2ece7f6a855f)
