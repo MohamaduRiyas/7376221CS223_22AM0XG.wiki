@@ -2,11 +2,12 @@
 
 ---
 
-## **1. Setting Up the Docker Environment**
-
 ### **1.1 Account Registration**
 - **Docker Hub:** Registered an account under [mohamaduriyas](https://hub.docker.com/) for accessing and storing Docker images.
-- **LinkedIn:** Created a LinkedIn profile ([mohamaduriyas](https://www.linkedin.com/in/mohamadu-riyas/)) to build professional connections.
+- **LinkedIn:** Created a LinkedIn profile for college [mohamaduriyas](https://www.linkedin.com/in/mohamadu-riyas/) and a personal LinkedIn profile [md-riyas-s-248b1a322](https://www.linkedin.com/in/md-riyas-s-248b1a322/).
+
+---
+
 
 ### **1.2 Installing Docker Desktop**
 - Installed Docker Desktop on the local machine for container management.
@@ -287,3 +288,4 @@
   ![ML Application Execution Result](#)
 
 ---
+
