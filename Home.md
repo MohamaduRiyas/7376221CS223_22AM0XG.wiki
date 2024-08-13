@@ -65,7 +65,13 @@ Login Succeeded
 ---10.docker pull nginx, images, docker run -itd ngix  
 if the commond is run or not check command is docker ps
 
----11.docker start,stop,restart
+---11.docker start,
+stop -- 
+![image](https://github.com/user-attachments/assets/17eab561-e916-45b6-9fbe-ac440a5daedb)
+
+,restart --- 
+![image](https://github.com/user-attachments/assets/5b83779b-56c2-4e60-8014-d1b08413be69)
+
 
 ----12.docker logs
 
