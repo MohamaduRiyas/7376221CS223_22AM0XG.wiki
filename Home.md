@@ -185,7 +185,7 @@
   docker build -t mohamaduriyas/my-flask-app .
   ```
 
-  ![Building Docker Image](https://github.com/user-attachments/assets/ac12394d-b313-45d5-8be7-a538e30122e6)
+![image](https://github.com/user-attachments/assets/6810d04f-905f-4428-bb13-8e9b4c67f208)
 
 #### **3.3 Verifying the Image**
 - Verified that the Docker image was successfully pushed to [Docker Hub](https://hub.docker.com/).
@@ -196,8 +196,6 @@
   ```bash
   docker run -p 5000:5000 mohamaduriyas/my-flask-app
   ```
-
-- Access the application at `http://localhost:5000/`.
 
 #### **3.5 Pulling and Running an Image**
 - Pulled and ran an image from Docker Hub:
@@ -210,10 +208,8 @@
 - Pushed the image back to Docker Hub:
 
   ```bash
-  docker push mohamaduriyas/hello-world
+  docker push hanish1103k/hello-world
   ```
-
-  ![Docker Pull](https://github.com/user-attachments/assets/87fdc4a9-d22f-48ee-859e-39443fb453e0)
   ![Running Docker Container](https://github.com/user-attachments/assets/ca053f32-b397-4373-91cb-8d207ccfa42d)
   ![Docker Hub Verification](https://github.com/user-attachments/assets/ef4c7dd1-3b9f-4bf2-abd1-c1baad948045)
 
@@ -221,18 +217,12 @@
 
 ### **4. Dockerizing the Machine Learning Model**
 
----
-
 #### **4.1 Machine Learning Application Setup**
 - Developed a script to train a Random Forest classifier on the Iris dataset and saved the model for deployment.
 
----
 
 #### **4.2 Creating a Dockerfile for ML Application**
 - Designed a Dockerfile to containerize the machine learning application.
-
-  ![Dockerfile for ML Application](#)
-
 ---
 
 #### **4.3 Building and Running the ML Docker Image**
@@ -241,31 +231,14 @@
   ```bash
   docker build -t mohamaduriyas/ml-app .
   ```
-
-  ![Building ML Docker Image](#)
-
 - Ran the Docker container, ensuring successful model training and execution.
-
-  ![Running ML Docker Container](#)
-
 ---
 
 ### **5. Docker Compose for Flask and Machine Learning Applications**
-
 ---
 
 #### **5.1 Project Directory Structure**
 - Organized the project with directories for the Flask application (`app`) and the machine learning application (`final`).
-
-  ![Project Directory Structure](#)
-
----
-
-#### **5.2 Creating the Docker Compose File**
-- Developed a `docker-compose.yml` file to manage both containers.
-
-  ![Docker Compose File](#)
-
 ---
 
 #### **5.3 Running Containers with Docker Compose**
@@ -274,18 +247,4 @@
   ```bash
   docker-compose up --build
   ```
-
-  ![Docker Compose Up Command](#)
-
----
-
-#### **5.4 Accessing the Applications**
-- **Flask Application:** Available at `http://localhost:5000` with a custom route at `http://localhost:5000/getdetails`.
-- **ML Application:** The model was trained and executed successfully within the container.
-
-  ![Flask Application Running](#)
-  ![Custom Route Test](#)
-  ![ML Application Execution Result](#)
-
----
 
